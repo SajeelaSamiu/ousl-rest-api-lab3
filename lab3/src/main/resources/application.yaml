@@ -1,19 +1,18 @@
 spring:
   application:
     name: lab3
-server:
-  port: 8080
-
-spring:
   datasource:
     url: "jdbc:postgresql://${DB_HOST:localhost}:5432/ousl_db"
     username: ${DB_USER:postgres}
-    password: ${DB_PASS:Ous1CloudPass2026!}
+    password: ${DB_PASS:}
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
       ddl-auto: update
     show-sql: true
+
+server:
+  port: 8080
 
 management:
   endpoints:
@@ -23,5 +22,3 @@ management:
   endpoint:
     health:
       show-details: always
-
-      
