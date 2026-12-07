@@ -11,9 +11,9 @@ public class Student {
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private Long id;
-	private String name;
+	private String studentName;
+	private String courseName;
 	private String email;
-	private String course;
 
 	public Student() {
 	}
@@ -21,12 +21,12 @@ public class Student {
 	public Long getId() { return id; }
 	public void setId(Long id) { this.id = id; }
 
-	public String getName() { return name; }
-	public void setName(String name) { this.name = name; }
+	public String getStudentName() { return studentName; }
+	public void setStudentName(String studentName) { this.studentName = studentName; }
+
+	public String getCourseName() { return courseName; }
+	public void setCourseName(String courseName) { this.courseName = courseName; }
 
 	public String getEmail() { return email; }
 	public void setEmail(String email) { this.email = email; }
-
-	public String getCourse() { return course; }
-	public void setCourse(String course) { this.course = course; }
 }
